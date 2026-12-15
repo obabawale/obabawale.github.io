@@ -9,6 +9,8 @@ The intended domain ends in `.xyz`, not `.zyz`.
 1. In **Settings → Pages → Build and deployment**, select **GitHub Actions**.
    The existing `.github/workflows/static.yml` publishes the repository root,
    including `index.html`, on pushes to `main`. No build step is needed.
+   A repository administrator must enable Pages in these settings before the
+   workflow can deploy; `GITHUB_TOKEN` cannot enable Pages automatically.
 2. Verify ownership of `olalekanbabawale.xyz` in your account's **Settings →
    Pages** before connecting it. In the repository's **Settings → Pages →
    Custom domain**, enter `olalekanbabawale.xyz` and save.
